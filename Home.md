@@ -8,6 +8,6 @@ Welcome to the VoiceOverDesigner wiki!
 5. Run
 
 # What's next
-- Understand [project's structure](https://github.com/akaDuality/VoiceOverDesigner/wiki/Project's-stucture)
-- Look for an [open issues](https://github.com/akaDuality/VoiceOverDesigner/issues) that you would like to fix 
-- Ask a question or share your idea in [Discussions](https://github.com/akaDuality/VoiceOverDesigner/discussions)
+- Understand [project's structure](https://github.com/VODGroup/VoiceOverDesigner/wiki/Project's-stucture)
+- Look for an [open issues](https://github.com/VODGroup/VoiceOverDesigner/issues) that you would like to fix 
+- Ask a question or share your idea in [Discussions](https://github.com/VODGroup/VoiceOverDesigner/discussions)
