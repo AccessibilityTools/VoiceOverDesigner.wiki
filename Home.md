@@ -4,7 +4,7 @@ Welcome to the VoiceOverDesigner wiki!
 1. Download the code
 2. Open `VoiceOver Designer.xcworkspace`
 3. Select `VoiceOver Designer` scheme
-4. Change developer's profile under `Signing & Capabilities` of `VoiceOver Designer` target
+4. Optional: select developer's profile under `Signing & Capabilities` of `VoiceOver Designer` target to yours. It enables 'recent' documents
 5. Run
 
 # What's next
