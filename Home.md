@@ -4,8 +4,9 @@ Welcome to the VoiceOverDesigner wiki!
 1. Download the code
 2. Open `VoiceOver Designer.xcworkspace`
 3. Select `VoiceOver Designer` scheme
-4. Optional: select developer's profile under `Signing & Capabilities` of `VoiceOver Designer` target to yours. It enables 'recent' documents
-5. Run
+4. Remove `In-App Purchase` capability under `Signing & Capabilities` of `VoiceOver Designer`
+5. Optional: select developer's profile under `Signing & Capabilities` of `VoiceOver Designer` target to yours. It enables 'recent' documents
+6. Run
 
 # What's next
 - Understand [project's structure](https://github.com/VODGroup/VoiceOverDesigner/wiki/Project's-stucture)
